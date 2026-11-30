@@ -7,7 +7,8 @@
 !/Stage 2/
 !/PCA and Scaling/
 !/Stage 3/
-!/Stage 4 - MLOps Integration/
+!/Stage 4/
+!/MLOps Integration/
 
 # Never commit environments or caches
 **/venv/
@@ -20,3 +21,5 @@
 
 # Chat transcripts stay local (removed from GitHub on purpose)
 **/Our_Chat_*.md
+# Personal viva preparation notes stay local
+/MLOps Integration/Faculty_QA_Prep.md

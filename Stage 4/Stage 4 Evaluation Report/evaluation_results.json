@@ -1,0 +1,215 @@
+{
+ "baseline_most_frequent": {
+  "acc": 0.515852442671984,
+  "f1w": 0.35109451965072946,
+  "f1m": 0.22687012189774622,
+  "bal": 0.3333333333333333
+ },
+ "baseline_stratified": {
+  "acc": 0.4015952143569292,
+  "f1w": 0.40051028804039746,
+  "f1m": 0.33211357274869113,
+  "bal": 0.3322012048716437
+ },
+ "gb_test": {
+  "acc": 0.9358923230309073,
+  "f1w": 0.935867369730017,
+  "f1m": 0.9337975004646473,
+  "bal": 0.9306891224154707
+ },
+ "gb_train_acc": 0.9409257459059298,
+ "per_class": {
+  "Average": {
+   "precision": 0.9330911871535079,
+   "recall": 0.9433706996521067,
+   "f1-score": 0.9382027871215761,
+   "support": 5174.0
+  },
+  "Outperforming": {
+   "precision": 0.9391936549900859,
+   "recall": 0.9144144144144144,
+   "f1-score": 0.9266384088686013,
+   "support": 1554.0
+  },
+  "Underperforming": {
+   "precision": 0.9388314059646987,
+   "recall": 0.934282253179891,
+   "f1-score": 0.9365513054037644,
+   "support": 3302.0
+  },
+  "accuracy": 0.9358923230309073,
+  "macro avg": {
+   "precision": 0.9370387493694308,
+   "recall": 0.9306891224154707,
+   "f1-score": 0.9337975004646473,
+   "support": 10030.0
+  },
+  "weighted avg": {
+   "precision": 0.9359264251926499,
+   "recall": 0.9358923230309073,
+   "f1-score": 0.935867369730017,
+   "support": 10030.0
+  }
+ },
+ "cm": [
+  [
+   3085,
+   217,
+   0
+  ],
+  [
+   201,
+   4881,
+   92
+  ],
+  [
+   0,
+   133,
+   1421
+  ]
+ ],
+ "cv5": {
+  "mean": 0.9358907386030865,
+  "std": 0.0004815274693419197,
+  "folds": [
+   0.9363,
+   0.9353,
+   0.9361,
+   0.9353,
+   0.9364
+  ]
+ },
+ "grp_position": [
+  {
+   "position": "Attack",
+   "n": 2716,
+   "acc": 0.9359,
+   "pred_out_%": 0.1933,
+   "true_under_%": 0.2957
+  },
+  {
+   "position": "Defender",
+   "n": 3176,
+   "acc": 0.9288,
+   "pred_out_%": 0.1524,
+   "true_under_%": 0.3306
+  },
+  {
+   "position": "Goalkeeper",
+   "n": 1179,
+   "acc": 0.9517,
+   "pred_out_%": 0.0178,
+   "true_under_%": 0.4368
+  },
+  {
+   "position": "Midfield",
+   "n": 2840,
+   "acc": 0.9345,
+   "pred_out_%": 0.1701,
+   "true_under_%": 0.3229
+  }
+ ],
+ "grp_confederation": [
+  {
+   "confederation": "amerika",
+   "n": 860,
+   "acc": 0.9895,
+   "pred_out_%": 0.0977,
+   "true_under_%": 0.05
+  },
+  {
+   "confederation": "asien",
+   "n": 568,
+   "acc": 0.9894,
+   "pred_out_%": 0.0528,
+   "true_under_%": 0.044
+  },
+  {
+   "confederation": "europa",
+   "n": 7838,
+   "acc": 0.9213,
+   "pred_out_%": 0.1745,
+   "true_under_%": 0.4
+  }
+ ],
+ "grp_age_group": [
+  {
+   "age_group": "<=21",
+   "n": 1535,
+   "acc": 0.985,
+   "pred_out_%": 0.0287,
+   "true_under_%": 0.2215
+  },
+  {
+   "age_group": "22-25",
+   "n": 2149,
+   "acc": 0.9628,
+   "pred_out_%": 0.0973,
+   "true_under_%": 0.3723
+  },
+  {
+   "age_group": "26-30",
+   "n": 2512,
+   "acc": 0.9502,
+   "pred_out_%": 0.2054,
+   "true_under_%": 0.3376
+  },
+  {
+   "age_group": "31+",
+   "n": 3823,
+   "acc": 0.8917,
+   "pred_out_%": 0.1946,
+   "true_under_%": 0.3421
+  }
+ ],
+ "grp_foot": [
+  {
+   "foot": "both",
+   "n": 352,
+   "acc": 0.9062,
+   "pred_out_%": 0.1591,
+   "true_under_%": 0.3835
+  },
+  {
+   "foot": "left",
+   "n": 2165,
+   "acc": 0.9303,
+   "pred_out_%": 0.1774,
+   "true_under_%": 0.3423
+  },
+  {
+   "foot": "right",
+   "n": 6316,
+   "acc": 0.9313,
+   "pred_out_%": 0.1677,
+   "true_under_%": 0.325
+  }
+ ],
+ "label_by_age_full": [
+  {
+   "age_group": "<=21",
+   "Average": 0.745,
+   "Outperforming": 0.025,
+   "Underperforming": 0.23
+  },
+  {
+   "age_group": "22-25",
+   "Average": 0.55,
+   "Outperforming": 0.103,
+   "Underperforming": 0.346
+  },
+  {
+   "age_group": "26-30",
+   "Average": 0.463,
+   "Outperforming": 0.185,
+   "Underperforming": 0.351
+  },
+  {
+   "age_group": "31+",
+   "Average": 0.446,
+   "Outperforming": 0.212,
+   "Underperforming": 0.342
+  }
+ ],
+ "age_missing": 49
+}
