@@ -3,17 +3,20 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/README.md
 !/Stage 1/
 !/Stage 2/
 !/PCA and Scaling/
 !/Stage 3/
 !/Stage 4/
+!/Stage 5/
 !/MLOps Integration/
 
-# Never commit environments or caches
+# Never commit environments, caches, or temp build files
 **/venv/
 **/__pycache__/
 *.pyc
+Stage 5/_*
 
 # Stage 3: random forest model is 66 MB (over GitHub's 50 MB warning) and is
 # reproducible from stage-3-code.ipynb; the final model (model.pkl) is committed.
