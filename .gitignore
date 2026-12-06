@@ -26,3 +26,6 @@ Stage 5/_*
 **/Our_Chat_*.md
 # Personal viva preparation notes stay local
 /MLOps Integration/Faculty_QA_Prep.md
+
+# PowerPoint files stay local (the presentation is shared as PDF)
+*.pptx

@@ -8,11 +8,11 @@
 | :--- | :--- |
 | Final report | [`Stage 5/AIAD_Final_Report_Adhipatya_Saxena_new.pdf`](Stage%205/AIAD_Final_Report_Adhipatya_Saxena_new.pdf) |
 | Poster (A1) | [`Stage 5/AIAD_Poster_A1_Final_Adhipatya_Saxena.pdf`](Stage%205/AIAD_Poster_A1_Final_Adhipatya_Saxena.pdf) |
-| Presentation | [`Stage 5/AIAD_Presentation_Adhipatya_Saxena_new.pptx`](Stage%205/AIAD_Presentation_Adhipatya_Saxena_new.pptx) |
+| Presentation | [`Stage 5/AIAD_Presentation_Adhipatya_Saxena_final.pdf`](Stage%205/AIAD_Presentation_Adhipatya_Saxena_final.pdf) |
 | Stage 1 report (problem definition) | [`Stage 1/Stage_1_Report_adhipatya_final.pdf`](Stage%201/Stage_1_Report_adhipatya_final.pdf) |
-| Stage 2 report (data exploration, PCA, LDA) | [`Stage 2/Original Stage 2 content/AI project stage 2 report - final - adhipatya.pdf`](Stage%202/Original%20Stage%202%20content/AI%20project%20stage%202%20report%20-%20final%20-%20adhipatya.pdf) |
+| Stage 2 report (data exploration, PCA, LDA) | [`Stage 2/AI project stage 2 report - final - adhipatya.pdf`](Stage%202/AI%20project%20stage%202%20report%20-%20final%20-%20adhipatya.pdf) |
 | Stage 3 report (model comparison) | [`Stage 3/Stage3_Comparison_Football_Final (2).pdf`](Stage%203/Stage3_Comparison_Football_Final%20(2).pdf) |
-| Stage 4 report (evaluation and synthesis) | [`Stage 4/Stage 4 Evaluation Report/Stage4_Evaluation_Report_Adhipatya_final.pdf`](Stage%204/Stage%204%20Evaluation%20Report/Stage4_Evaluation_Report_Adhipatya_final.pdf) |
+| Stage 4 report (evaluation and synthesis) | [`Stage 4/Stage4_Evaluation_Report_Adhipatya_final.pdf`](Stage%204/Stage4_Evaluation_Report_Adhipatya_final.pdf) |
 | Model notebook | [`Stage 3/stage-3-code.ipynb`](Stage%203/stage-3-code.ipynb) |
 | Web application and MLOps system | [`MLOps Integration/`](MLOps%20Integration/) |
 | Dataset | [Kaggle: Player Scores (Transfermarkt)](https://www.kaggle.com/datasets/davidcariboo/player-scores) (merged copy in `Stage 1/`, cleaned copy in `Stage 2/` and `Stage 3/`) |
@@ -209,9 +209,10 @@ AI-project-JLU/
 │   └── Stage_1_Report_adhipatya_final.pdf
 │
 ├── Stage 2/                       # exploration, MIDIO, cleaning (73 → 44 columns)
+│   ├── code file 1.ipynb … code file 4_new-2.ipynb
 │   ├── cleaned_football_dataset_final.csv
-│   ├── Original Stage 2 content/  # original report, notebooks and MIDIO sheet
-│   └── Stage_2_report_adhipatya_final_new.pdf
+│   ├── Stage-2-MIDIO-adhipatya (2).xlsx
+│   └── AI project stage 2 report - final - adhipatya.pdf
 │
 ├── PCA and Scaling/               # scaling, encoding and PCA (exploratory)
 │
@@ -221,10 +222,12 @@ AI-project-JLU/
 │   ├── model.pkl                  # final preprocessing + Gradient Boosting pipeline
 │   └── model_comparison_updated.csv
 │
-├── Stage 4/
-│   └── Stage 4 Evaluation Report/ # evaluation report, script and raw results
+├── Stage 4/                       # evaluation report, script and raw results
+│   ├── Stage4_Evaluation_Report_Adhipatya_final.pdf
+│   ├── stage4_evaluation.py
+│   └── evaluation_results.json
 │
-├── Stage 5/                       # final report, poster, presentation, figures
+├── Stage 5/                       # final report, A1 poster, presentation (PDF), figures
 │
 ├── MLOps Integration/
 │   ├── fastapi-service/           # model API (app.py) and standalone web page
@@ -361,8 +364,8 @@ B.Tech Artificial Intelligence, Jagran Lakecity University, Bhopal
 -   Apache Airflow. <https://airflow.apache.org>
 -   FastAPI. <https://fastapi.tiangolo.com> and Django. <https://www.djangoproject.com>
 
-**AI tools acknowledgement:** Generative AI coding assistants (OpenAI
-ChatGPT, OpenCode, Antigravity/Gemini and Anthropic Claude Code) were used
+**AI tools acknowledgement:** Generative AI coding assistants (Antigravity/Gemini
+and Claude Code) were used
 as productivity aids for brainstorming, integration code and documentation.
 All modelling decisions, experiments, evaluations and final deliverables
 were checked and run on the project's own code and data.
