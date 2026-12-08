@@ -6,16 +6,13 @@
 
 | Deliverable | File |
 | :--- | :--- |
-| Final report | [`Stage 5/AIAD_Final_Report_Adhipatya_Saxena_new.pdf`](Stage%205/AIAD_Final_Report_Adhipatya_Saxena_new.pdf) |
-| Poster (A1) | [`Stage 5/AIAD_Poster_A1_Final_Adhipatya_Saxena.pdf`](Stage%205/AIAD_Poster_A1_Final_Adhipatya_Saxena.pdf) |
-| Presentation | [`Stage 5/AIAD_Presentation_Adhipatya_Saxena_final.pdf`](Stage%205/AIAD_Presentation_Adhipatya_Saxena_final.pdf) |
 | Stage 1 report (problem definition) | [`Stage 1/Stage_1_Report_adhipatya_final.pdf`](Stage%201/Stage_1_Report_adhipatya_final.pdf) |
 | Stage 2 report (data exploration, PCA, LDA) | [`Stage 2/AI project stage 2 report - final - adhipatya.pdf`](Stage%202/AI%20project%20stage%202%20report%20-%20final%20-%20adhipatya.pdf) |
 | Stage 3 report (model comparison) | [`Stage 3/Stage3_Comparison_Football_Final (2).pdf`](Stage%203/Stage3_Comparison_Football_Final%20(2).pdf) |
 | Stage 4 report (evaluation and synthesis) | [`Stage 4/Stage4_Evaluation_Report_Adhipatya_final.pdf`](Stage%204/Stage4_Evaluation_Report_Adhipatya_final.pdf) |
 | Model notebook | [`Stage 3/stage-3-code.ipynb`](Stage%203/stage-3-code.ipynb) |
 | Web application and MLOps system | [`MLOps Integration/`](MLOps%20Integration/) |
-| Dataset | [Kaggle: Player Scores (Transfermarkt)](https://www.kaggle.com/datasets/davidcariboo/player-scores) (merged copy in `Stage 1/`, cleaned copy in `Stage 2/` and `Stage 3/`) |
+| Datasets (raw, processed, clean) | [`datasets/`](datasets/) (source: [Kaggle: Player Scores (Transfermarkt)](https://www.kaggle.com/datasets/davidcariboo/player-scores)) |
 
 ## Project Overview
 
@@ -69,13 +66,28 @@ into one player-level dataset (one row per player) in Stage 1:
 | Dataset detail | Value |
 | :--- | :--- |
 | Total player records | 50,149 |
-| Columns after merging | 73 |
+| Columns after merging | 71 (73 with the 2 target columns) |
 | Columns after cleaning (Stage 2) | 44 |
 | Input features used by the final model | 14 (9 numeric, 5 categorical) |
 | `Average` players | 25,872 (51.6%) |
 | `Underperforming` players | 16,508 (32.9%) |
 | `Outperforming` players | 7,769 (15.5%) |
 | Duplicate rows | 0 |
+
+### Dataset files
+
+The `datasets/` folder holds every version of the data (see
+[`datasets/README.md`](datasets/README.md)):
+
+| Folder | File | Rows × columns | Description |
+| :--- | :--- | :--- | :--- |
+| `datasets/raw/` | `merged_dataset.csv` | 50,149 × 71 | Six Kaggle files merged, one row per player |
+| `datasets/processed/` | `merged_dataset_with_target_final.csv` | 50,149 × 73 | Merged data plus the target score and rating |
+| `datasets/processed/` | `football_pca_dataset_80_percent.csv` | 50,149 × 11 | Exploratory PCA output (not used by the final model) |
+| `datasets/clean/` | `football_players.csv` | 50,149 × 44 | **Final cleaned dataset** used to train the model |
+
+The original Kaggle CSV files are not included because some are very large;
+download them from the Kaggle link above.
 
 ### How the target was created
 
@@ -202,7 +214,7 @@ rating, and Django stores every prediction in its history.
 ``` text
 AI-project-JLU/
 │
-├── Stage 1/                       # problem definition, merged dataset, target creation
+├── Stage 1/                       # problem definition, dataset merging, target creation
 │   ├── abcd2.py                   # creates the target score and rating
 │   ├── merged_dataset.csv
 │   ├── merged_dataset_with_target_final.csv
@@ -227,8 +239,6 @@ AI-project-JLU/
 │   ├── stage4_evaluation.py
 │   └── evaluation_results.json
 │
-├── Stage 5/                       # final report, A1 poster, presentation (PDF), figures
-│
 ├── MLOps Integration/
 │   ├── fastapi-service/           # model API (app.py) and standalone web page
 │   ├── django-scoutiq/            # ScoutIQ web application
@@ -237,6 +247,12 @@ AI-project-JLU/
 │   ├── docker/                    # MLflow image
 │   ├── dvc.yaml, params.yaml      # DVC pipeline and parameters
 │   └── docker-compose.yml
+│
+├── datasets/                      # every version of the data
+│   ├── raw/                       # merged_dataset.csv
+│   ├── processed/                 # + target columns; exploratory PCA output
+│   ├── clean/                     # football_players.csv (final, used by the model)
+│   └── README.md
 │
 └── README.md
 ```
